@@ -1,0 +1,22 @@
+[project]
+name = "finlab-project"
+version = "0.1.0"
+description = "Financial analysis with FinLab and XGBoost"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "finlab>=1.5.5",
+    "matplotlib>=3.10.7",
+    "numpy>=2.0.0",
+    "pandas>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "scikit-learn>=1.5.0",
+    "xgboost>=2.0.0",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+extra-index-url = ["https://download.pytorch.org/whl/cu124"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.6.0"]
