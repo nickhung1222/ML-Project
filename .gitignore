@@ -13,3 +13,15 @@ wheels/
 .env
 .env.local
 .env.*.local
+
+# Data cache files
+data/cache/
+*.parquet
+*.h5
+*.pkl
+
+# Model files
+models/
+*.pt
+*.pth
+*.joblib
